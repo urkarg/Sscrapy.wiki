@@ -1,9 +1,9 @@
 0.Pre-requisites
-> Basics of HTML - acent pe structura - 4 ore
-> > tipuri de elemente
-> > tipuri de atribute
-> Sintaxa xpath - 2 ore
-> Research Scrapy - 3 ore
+* Basics of HTML - acent pe structura - 4 ore
+* *  tipuri de elemente
+* *  tipuri de atribute
+*  Sintaxa xpath - 2 ore
+*  Research Scrapy - 3 ore
 Estimated completion time: 1 saptamana - 18.02.2024
 
 1. Extragere json dintr-un anunt de pe storia
