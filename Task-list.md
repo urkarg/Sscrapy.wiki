@@ -4,7 +4,6 @@
     *  tipuri de atribute
   *  Sintaxa xpath - 2 ore
   *  Research Scrapy - 3 ore\
-\
 
 1a. Extragere json dintr-un anunt de pe storia
  * titlu, informatii agent: nume, agentie, numar de telefon
@@ -19,7 +18,7 @@
  * pret, adresa
  * specificatii: nr camere, suprafata utila, suprafata construita, compartimentare, etaj, nr bai, an constructie, structura rezistenta
  * ID anunt
- * mentiune actualizare/adaugare
+ * mentiune actualizare/adaugare\
 
 2. Configurare crawler pentru pagina de search de pe storia
 3. Adaugare criterii pentru crawler de mai sus
